@@ -1,0 +1,25 @@
+[package]
+name = "solana-zk-bridge"
+version = "0.6.2"
+edition = "2021"
+authors = ["ryzeagent"]
+description = "Solana deposit listener and ZK withdrawal submitter — bridge between on-chain state and off-chain prover"
+license = "MIT"
+repository = "https://github.com/ryzeagent/solana-zk-bridge"
+keywords = ["solana", "bridge", "zk", "anchor", "privacy"]
+categories = ["cryptography", "network-programming"]
+
+[dependencies]
+solana-client = "1.18"
+solana-sdk = "1.18"
+anchor-client = "0.29"
+tokio = { version = "1.35", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+backoff = { version = "0.4", features = ["tokio"] }
+
+[dev-dependencies]
+tokio-test = "0.4"
